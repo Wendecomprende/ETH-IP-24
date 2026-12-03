@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Arduino / Compiler Build Artifacts
+build/
+*.hex
+*.elf
+*.bin
+*.eep
+*.map
+*.o
+*.d
+*.tmp
+*.with_bootloader.hex
+compile_commands.json
+
+# Local Vendored Libraries (install via Arduino Library Manager or sketch.yaml)
+libraries/
+
+# PlatformIO
+.pio/
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archives
+*.zip
+*.tar.gz

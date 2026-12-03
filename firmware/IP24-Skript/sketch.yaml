@@ -1,0 +1,33 @@
+profiles:
+  uno:
+    fqbn: arduino:avr:uno
+    platforms:
+      - platform: arduino:avr (1.8.6)
+    libraries:
+      - Adafruit Motor Shield V2 Library (1.1.3)
+      - Adafruit BusIO (1.16.2)
+      - QTRSensors (4.0.0)
+      - Servo (1.2.2)
+      - Adafruit_VL53L0X (1.2.4)
+
+  minima:
+    fqbn: arduino:renesas_uno:minima
+    platforms:
+      - platform: arduino:renesas_uno (1.2.2)
+    libraries:
+      - Adafruit Motor Shield V2 Library (1.1.3)
+      - Adafruit BusIO (1.16.2)
+      - QTRSensors (4.0.0)
+      - Servo (1.2.2)
+      - Adafruit_VL53L0X (1.2.4)
+
+  unor4wifi:
+    fqbn: arduino:renesas_uno:unor4wifi
+    platforms:
+      - platform: arduino:renesas_uno (1.2.2)
+    libraries:
+      - Adafruit Motor Shield V2 Library (1.1.3)
+      - Adafruit BusIO (1.16.2)
+      - QTRSensors (4.0.0)
+      - Servo (1.2.2)
+      - Adafruit_VL53L0X (1.2.4)
